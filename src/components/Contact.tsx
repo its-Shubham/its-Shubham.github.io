@@ -4,7 +4,7 @@ import { GithubIcon, LinkedinIcon } from "./ui/BrandIcons";
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-24 relative bg-background">
+    <section id="contact" className="py-24 relative bg-transparent">
       {/* Background details */}
       <div className="absolute top-[20%] left-[5%] w-[350px] h-[350px] rounded-full bg-accent-indigo/5 blur-[120px] pointer-events-none" />
       <div className="absolute bottom-[10%] right-[5%] w-[300px] h-[300px] rounded-full bg-accent-teal/5 blur-[100px] pointer-events-none" />

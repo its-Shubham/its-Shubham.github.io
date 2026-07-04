@@ -9,10 +9,13 @@ import Projects from "./components/Projects";
 import Certifications from "./components/Certifications";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import CanvasBackground from "./components/ui/CanvasBackground";
 
 export default function App() {
   return (
-    <div className="relative min-h-screen bg-background text-white selection:bg-accent-indigo selection:text-white antialiased">
+    <div className="relative min-h-screen text-white selection:bg-accent-indigo selection:text-white antialiased">
+      <CanvasBackground />
+      
       {/* Textured noise overlay */}
       <div className="noise-overlay" />
       

@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 export default function Certifications() {
   return (
-    <section id="certifications" className="py-20 relative bg-[#07070a] border-t border-white/5">
+    <section id="certifications" className="py-20 relative bg-transparent border-t border-white/5">
       {/* Background element */}
       <div className="absolute top-[30%] right-[10%] w-[200px] h-[200px] rounded-full bg-accent-violet/5 blur-[80px] pointer-events-none" />
 

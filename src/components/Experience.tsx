@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-24 relative bg-background">
+    <section id="experience" className="py-24 relative bg-transparent">
       {/* Background decoration */}
       <div className="absolute top-[30%] left-[2%] w-[250px] h-[250px] rounded-full bg-accent-indigo/5 blur-[100px] pointer-events-none" />
 
