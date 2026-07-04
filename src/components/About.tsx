@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 export default function About() {
   return (
-    <section id="about" className="py-24 relative bg-[#07070a]">
+    <section id="about" className="py-24 relative bg-transparent">
       {/* Subtle details */}
       <div className="absolute top-[30%] right-[5%] w-[200px] h-[200px] rounded-full bg-accent-violet/5 blur-[80px] pointer-events-none" />
 

@@ -13,7 +13,7 @@ export default function AIExpertise() {
   ];
 
   return (
-    <section id="ai-expertise" className="py-24 relative bg-background">
+    <section id="ai-expertise" className="py-24 relative bg-transparent">
       {/* Background radial glows */}
       <div className="absolute top-[20%] left-[5%] w-[300px] h-[300px] rounded-full bg-accent-indigo/5 blur-[100px] pointer-events-none" />
       <div className="absolute bottom-[20%] right-[5%] w-[300px] h-[300px] rounded-full bg-accent-teal/5 blur-[100px] pointer-events-none" />

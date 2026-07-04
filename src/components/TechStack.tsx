@@ -10,7 +10,7 @@ export default function TechStack() {
     : [skillCategories[activeCategory]];
 
   return (
-    <section id="skills" className="py-24 relative bg-[#07070a]">
+    <section id="skills" className="py-24 relative bg-transparent">
       {/* Background visual detail */}
       <div className="absolute top-[20%] right-[2%] w-[250px] h-[250px] rounded-full bg-accent-teal/5 blur-[100px] pointer-events-none" />
 

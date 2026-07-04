@@ -25,7 +25,7 @@ export default function Hero() {
     <section
       id="hero"
       onMouseMove={handleMouseMove}
-      className="relative min-h-screen flex items-center justify-center pt-24 pb-16 overflow-hidden bg-background"
+      className="relative min-h-screen flex items-center justify-center pt-24 pb-16 overflow-hidden bg-transparent"
     >
       {/* Vercel-style background grid */}
       <div className="absolute inset-0 grid-bg opacity-30 pointer-events-none" />

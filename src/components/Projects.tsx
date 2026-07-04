@@ -63,7 +63,7 @@ export default function Projects() {
   };
 
   return (
-    <section id="projects" className="py-24 relative bg-background border-t border-white/5 overflow-hidden">
+    <section id="projects" className="py-24 relative bg-transparent border-t border-white/5 overflow-hidden">
       {/* Background visual glows */}
       <div className="absolute top-[25%] left-[5%] w-[300px] h-[300px] rounded-full bg-accent-indigo/5 blur-[100px] pointer-events-none" />
       <div className="absolute bottom-[20%] right-[5%] w-[250px] h-[250px] rounded-full bg-accent-teal/5 blur-[90px] pointer-events-none" />
